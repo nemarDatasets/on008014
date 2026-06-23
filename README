@@ -8,7 +8,7 @@ Raw BioSemi BDF recordings are stored under each participant folder.
 
 Processed EEGLAB datasets are stored under derivatives/:
 - derivatives/ICA contains ICA-stage EEGLAB .set/.fdt files.
-- derivatives/conditions_by_block contains clean EEG data segmented by block ready for BC correction EEGLAB .set/.fdt files.
+- derivatives/conditions_by_block contains clean EEG data ready for BC correction EEGLAB .set/.fdt files.
 - derivatives/analysis_outputs contains combined data tables used for statistical analyses.
 
 Analysis scripts are available on the accompanying OSF repository.
