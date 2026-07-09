@@ -1,0 +1,13 @@
+{
+  "TaskName": "frequency",
+  "TaskDescription": "Visual statistical learning condition with frequency-based regularities.",
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo",
+  "SamplingFrequency": 1024,
+  "PowerLineFrequency": 60,
+  "EEGReference": "CMS/DRL",
+  "EEGGround": "CMS/DRL",
+  "RecordingType": "continuous",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a"
+}

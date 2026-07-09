@@ -1,0 +1,16 @@
+{
+    "Name": "Not passive sponges: When attention wanes, our brains are less synchronized with the environment",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "raw",
+    "Authors": [
+        "Elena Greatti",
+        "Laura Batterink",
+        "Davide Crepaldi",
+        "Amy S. Finn"
+    ],
+    "License": "CC0",
+    "ReferencesAndLinks": [
+        "Analysis code available on OSF."
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds008014.v1.0.0"
+}
