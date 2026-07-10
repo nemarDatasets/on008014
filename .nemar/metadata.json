@@ -1,7 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Not passive sponges: When attention wanes, our brains are less synchronized with the environment",
+  "description": "This EEG dataset comprises raw and processed neuroimaging data from a visual statistical learning experiment designed to investigate the relationship between attention and neural synchronization with environmental stimuli. Participants were exposed to three experimental conditions (control, frequency, and temporal pattern), and the dataset includes raw BioSemi recordings along with preprocessed derivatives at multiple processing stages. The study examines how fluctuations in attentional state correlate with changes in brain-environment synchronization during implicit learning tasks.",
+  "methods_description": "Raw EEG data were collected using BioSemi systems during a visual statistical learning experiment with three conditions: control, frequency, and temporal pattern. Data preprocessing included independent component analysis (ICA) for artifact removal, followed by baseline correction. Processed datasets are provided at multiple stages: ICA-decomposed data and cleaned data ready for statistical analysis.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -14,47 +16,6 @@
     },
     "Amy S. Finn": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.18112/openneuro.ds008014.v1.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on008014",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on008014",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.17605/OSF.IO/59R6T",
-      "identifier_type": "DOI",
-      "relation_type": "IsSupplementedBy"
-    }
-  ],
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "0.0 KB (1 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".fdt",
-    ".json",
-    ".mat",
-    ".md",
-    ".set",
-    ".tsv"
-  ],
-  "description": "This EEG dataset comprises raw and processed recordings from a visual statistical learning experiment designed to investigate the relationship between attention and neural synchronization with environmental stimuli. Participants were exposed to three experimental conditions (control, frequency, and temporal pattern) while EEG activity was recorded using BioSemi systems. Rejected participants (2, 5, 13, 21, 27, 29, 30, 31, 86) are excluded from this dataset. The dataset includes raw BDF recordings, ICA-decomposed data, artifact-cleaned datasets, and derived statistical outputs, providing a comprehensive resource for examining how attentional engagement modulates brain-environment coupling.",
-  "methods_description": "Raw EEG data were acquired using BioSemi BDF recording systems during a visual statistical learning task with three conditions: control, frequency, and temporal pattern. Data processing included independent component analysis (ICA) decomposition and artifact rejection, with cleaned datasets prepared for baseline correction prior to statistical analysis.",
   "keywords": [
     {
       "term": "EEG"
@@ -69,23 +30,51 @@
       "term": "neural synchronization"
     },
     {
-      "term": "brain-environment coupling"
-    },
-    {
       "term": "visual perception"
     },
     {
       "term": "independent component analysis"
-    },
-    {
-      "term": "BioSemi"
-    },
-    {
-      "term": "artifact rejection"
-    },
-    {
-      "term": "visual statistical learning"
     }
   ],
-  "source_hash": "77ecfa54bad4513f43848e704b8d08950c570b88a5e395a3652b45dd61c9f233"
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/on008014",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008014",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17605/OSF.IO/59R6T",
+      "identifier_type": "DOI",
+      "relation_type": "IsSupplementedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds008014.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "85.9 GB (1108 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".fdt",
+    ".json",
+    ".mat",
+    ".md",
+    ".set",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "d5896b0797188d37f670dfae36a015ed918efc6f14f91eddda1e61de25760253"
 }
