@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008014-blue)](https://doi.org/10.82901/nemar.on008014)
+
 Not passive sponges: When attention wanes, our brains are less synchronized with the environment
 EEG dataset
 
