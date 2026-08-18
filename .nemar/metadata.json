@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Not passive sponges: When attention wanes, our brains are less synchronized with the environment",
-  "description": "This dataset comprises raw EEG recordings from a visual statistical learning experiment investigating how fluctuations in attention relate to neural synchronization with environmental input. Participants completed a task with three experimental conditions (control, frequency, and tp), with EEG data collected using a BioSemi BDF system. The dataset includes both raw recordings and derivative processed files (ICA-cleaned data and condition-segmented data) intended for statistical analyses examining attention-related neural entrainment.",
-  "methods_description": "Raw EEG data were recorded using a BioSemi BDF system during a visual statistical learning task with three conditions (control, frequency, and tp). Data were subsequently processed using ICA-based artifact removal and segmented by experimental block for further baseline-correction and statistical analysis.",
+  "description": "This dataset comprises raw EEG recordings from a visual statistical learning experiment examining how fluctuations in attention relate to neural synchronization with environmental input. Participants completed a task with three conditions—control, frequency, and transitional probability (tp)—designed to probe implicit learning of statistical regularities. The data support analyses linking attentional state to inter-brain and brain-stimulus synchronization.",
+  "methods_description": "Raw EEG data were recorded using BioSemi BDF hardware and stored per participant. Processed EEGLAB datasets include ICA-cleaned data and condition-segmented blocks prepared for baseline correction, with combined data tables generated for statistical analyses. Several participants were excluded from the final dataset due to rejection criteria.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -35,6 +35,9 @@
     },
     {
       "term": "neural synchronization"
+    },
+    {
+      "term": "BioSemi"
     }
   ],
   "related_identifiers": [
