@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Not passive sponges: When attention wanes, our brains are less synchronized with the environment",
-  "description": "This EEG dataset comprises raw and processed neuroimaging data from a visual statistical learning experiment designed to investigate the relationship between attention and neural synchronization with environmental stimuli. Participants were exposed to three experimental conditions (control, frequency, and temporal pattern), and the dataset includes raw BioSemi recordings along with preprocessed derivatives at multiple processing stages. The study examines how fluctuations in attentional state correlate with changes in brain-environment synchronization during implicit learning tasks.",
-  "methods_description": "Raw EEG data were collected using BioSemi systems during a visual statistical learning experiment with three conditions: control, frequency, and temporal pattern. Data preprocessing included independent component analysis (ICA) for artifact removal, followed by baseline correction. Processed datasets are provided at multiple stages: ICA-decomposed data and cleaned data ready for statistical analysis.",
+  "description": "This dataset comprises raw EEG recordings from a visual statistical learning experiment investigating how fluctuations in attention relate to neural synchronization with environmental input. Participants completed a task with three experimental conditions (control, frequency, and tp), with EEG data collected using a BioSemi BDF system. The dataset includes both raw recordings and derivative processed files (ICA-cleaned data and condition-segmented data) intended for statistical analyses examining attention-related neural entrainment.",
+  "methods_description": "Raw EEG data were recorded using a BioSemi BDF system during a visual statistical learning task with three conditions (control, frequency, and tp). Data were subsequently processed using ICA-based artifact removal and segmented by experimental block for further baseline-correction and statistical analysis.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -21,19 +21,20 @@
       "term": "EEG"
     },
     {
-      "term": "attention"
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     },
     {
       "term": "statistical learning"
     },
     {
+      "term": "Visual Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+    },
+    {
       "term": "neural synchronization"
-    },
-    {
-      "term": "visual perception"
-    },
-    {
-      "term": "independent component analysis"
     }
   ],
   "related_identifiers": [
@@ -50,7 +51,7 @@
     {
       "identifier": "10.17605/OSF.IO/59R6T",
       "identifier_type": "DOI",
-      "relation_type": "IsSupplementedBy"
+      "relation_type": "IsSupplementTo"
     },
     {
       "identifier": "10.18112/openneuro.ds008014.v1.0.0",
