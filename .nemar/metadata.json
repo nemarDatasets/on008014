@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Not passive sponges: When attention wanes, our brains are less synchronized with the environment",
-  "description": "This dataset comprises raw EEG recordings from a visual statistical learning experiment examining how fluctuations in attention relate to neural synchronization with environmental input. Participants completed a task with three conditions—control, frequency, and transitional probability (tp)—designed to probe implicit learning of statistical regularities. The data support analyses linking attentional state to inter-brain and brain-stimulus synchronization.",
-  "methods_description": "Raw EEG data were recorded using BioSemi BDF hardware and stored per participant. Processed EEGLAB datasets include ICA-cleaned data and condition-segmented blocks prepared for baseline correction, with combined data tables generated for statistical analyses. Several participants were excluded from the final dataset due to rejection criteria.",
+  "description": "Raw EEG recordings from a visual statistical learning experiment with three conditions (control, frequency, and transition probability). The dataset accompanies a study of how waning attention reduces synchronization between brain activity and environmental structure. It includes BioSemi BDF raw recordings, plus processed EEGLAB derivatives (ICA-stage data, clean condition-by-block data) and analysis output tables.",
+  "methods_description": "EEG was recorded with a BioSemi system during a visual statistical learning task with control, frequency, and tp conditions. Derivatives include ICA-stage EEGLAB datasets and cleaned block-wise data prepared for baseline correction; several participants were rejected and excluded.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -29,15 +29,10 @@
       "term": "statistical learning"
     },
     {
-      "term": "Visual Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+      "term": "visual perception"
     },
     {
       "term": "neural synchronization"
-    },
-    {
-      "term": "BioSemi"
     }
   ],
   "related_identifiers": [
@@ -54,7 +49,7 @@
     {
       "identifier": "10.17605/OSF.IO/59R6T",
       "identifier_type": "DOI",
-      "relation_type": "IsSupplementTo"
+      "relation_type": "References"
     },
     {
       "identifier": "10.18112/openneuro.ds008014.v1.0.0",
@@ -68,7 +63,7 @@
     "eeg"
   ],
   "sizes": [
-    "85.9 GB (1108 files)"
+    "80.01 GB (1108 files)"
   ],
   "formats": [
     ".bdf",
